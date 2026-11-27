@@ -1,12 +1,12 @@
 # Simulador_Decision_A-B_Testing
 *Nivel: Inicial*
 
-### **OBJETIVO DE NEGOCIO**
+### **OBJETIVO DE NEGOCIO** 💼
 
 Ayudar al equipo de producto a decidir con datos si conviene lanzar un nuevo diseño del botón de pago
 (Grupo B) o mantener el actual (Grupo A).
 
-### **QUÉ DEBE HACER TU CÓDIGO (GUÍA DE TRABAJO)**
+### **QUÉ DEBE HACER TU CÓDIGO (GUÍA DE TRABAJO)** 
 
 - **Filtrar ruido técnico:**
 
